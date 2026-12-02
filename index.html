@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243b">
+  <title>মেধাবৃত্তি পরীক্ষা ২০২৬ | উপায়ন</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #10243b;
+      --blue: #155eef;
+      --blue-dark: #124bc1;
+      --gold: #ffc857;
+      --green: #087443;
+      --ink: #172536;
+      --muted: #637083;
+      --paper: #ffffff;
+      --bg: #f3f7fc;
+      --line: #e2eaf3;
+      --shadow: 0 12px 32px rgb(16 36 59 / 8%);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--bg);
+      font: 16px/1.75 "Hind Siliguri", sans-serif;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, 92%); margin-inline: auto; }
+    .site-header, .site-footer { color: #fff; background: var(--navy); }
+    .site-header { padding: 17px 0; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-size: 19px; font-weight: 700; line-height: 1.35; }
+    .brand small { display: block; color: #c7d5e5; font-size: 12px; font-weight: 400; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .nav-links a { padding: 7px 12px; color: #fff; text-decoration: none; border-radius: 8px; background: rgb(255 255 255 / 10%); }
+    .nav-links a:hover, .nav-links a:focus-visible { background: rgb(255 255 255 / 20%); }
+    .hero {
+      padding: 64px 16px 76px;
+      color: #fff;
+      text-align: center;
+      background: radial-gradient(circle at 85% 10%, rgb(65 128 187 / 35%), transparent 30%), linear-gradient(125deg, #10243b, #1c5686);
+    }
+    .hero-inner { max-width: 800px; margin: auto; }
+    .tag { display: inline-block; padding: 5px 16px; color: #fff; border: 1px solid rgb(255 255 255 / 25%); border-radius: 999px; background: rgb(255 255 255 / 10%); }
+    .hero h1 { margin: 16px 0 8px; font-size: clamp(30px, 5vw, 48px); line-height: 1.2; }
+    .hero p { margin: 8px 0; color: #e4edf7; }
+    .hero-offer { margin-top: 24px; }
+    .hero-offer strong { display: block; color: var(--gold); font-size: clamp(28px, 5vw, 42px); line-height: 1.25; }
+    .offer-pill { display: inline-block; margin-top: 8px; padding: 7px 17px; color: var(--ink); font-weight: 700; border-radius: 9px; background: var(--gold); }
+    main { padding-bottom: 28px; }
+    .quick { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: -25px; position: relative; }
+    .quick a, .card { border: 1px solid var(--line); border-radius: 14px; background: var(--paper); box-shadow: var(--shadow); }
+    .quick a { padding: 14px 10px; text-align: center; text-decoration: none; font-weight: 600; transition: transform .18s ease, box-shadow .18s ease; }
+    .quick a:hover { transform: translateY(-3px); box-shadow: 0 16px 34px rgb(16 36 59 / 12%); }
+    .quick span { display: block; font-size: 24px; line-height: 1.3; }
+    section { padding: 48px 0 0; scroll-margin-top: 18px; }
+    .section-title { margin: 0 0 5px; color: var(--navy); text-align: center; font-size: clamp(25px, 3vw, 32px); line-height: 1.3; }
+    .lead { max-width: 700px; margin: 0 auto 22px; color: var(--muted); text-align: center; }
+    .card { padding: 22px; }
+    .intro-card { max-width: 900px; margin: auto; }
+    .intro-card h3 { margin: 0 0 8px; color: var(--navy); }
+    .intro-card p:last-child { margin-bottom: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 15px; }
+    .info-card { height: 100%; background: linear-gradient(145deg, #fff, #f5f9ff); }
+    .info-card h3, .card h3 { margin: 0 0 8px; color: var(--navy); }
+    .info-card p, .card p { margin: 0; }
+    .notice { margin-top: 16px; padding: 13px 16px; color: #664d03; border: 1px solid #f2dfaa; border-left: 5px solid var(--gold); border-radius: 10px; background: #fff8e6; }
+    .scroll { overflow-x: auto; padding: 0; }
+    table { width: 100%; min-width: 650px; border-collapse: collapse; background: #fff; }
+    th, td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { color: #fff; background: var(--navy); }
+    tbody tr:nth-child(even) { background: #f6f9fc; }
+    .list-card { margin-top: 16px; }
+    .list-card h3 { margin-bottom: 10px; }
+    .list-card ul { margin: 0; padding-left: 22px; }
+    .list-card li + li { margin-top: 3px; }
+    .old-price { color: #7b8794; text-decoration: line-through; }
+    .price { margin: 2px 0; color: var(--green); font-size: 27px; font-weight: 700; line-height: 1.35; }
+    .prize-card { background: #f7fbff; }
+    .form-card { max-width: 680px; margin-inline: auto; }
+    form { display: grid; gap: 8px; }
+    label { margin-top: 4px; font-weight: 600; }
+    input, select { width: 100%; padding: 12px 13px; color: var(--ink); border: 1px solid #bfd0df; border-radius: 8px; background: #fff; font: inherit; }
+    input:focus, select:focus { outline: 3px solid rgb(21 94 239 / 16%); border-color: var(--blue); }
+    .btn { display: inline-block; padding: 12px 18px; color: #fff; text-align: center; text-decoration: none; border: 0; border-radius: 9px; background: var(--blue); font: 600 16px "Hind Siliguri", sans-serif; cursor: pointer; }
+    .btn:hover { background: var(--blue-dark); }
+    .whatsapp-btn { margin-top: 10px; background: #20b85a; }
+    .whatsapp-btn:hover { background: #159447; }
+    .small { margin: 14px 0 0; color: var(--muted); font-size: 13px; }
+    .result-card { max-width: 850px; margin-inline: auto; }
+    .placeholder { margin-top: 14px; padding: 14px; color: #664d03; text-align: center; border: 1px dashed #e5c76b; border-radius: 9px; background: #fff8e6; }
+    .contact-card { text-align: center; }
+    .contact-card h3 { color: var(--green); font-size: 24px; }
+    .contact-card p { margin: 5px 0; }
+    .batch { margin: 18px 0 0; color: var(--green); font-size: 22px; }
+    .site-footer { margin-top: 52px; padding: 24px 0; text-align: center; }
+    .site-footer p { margin: 4px 0; color: #d7e2ee; }
+    @media (max-width: 760px) {
+      .nav { flex-direction: column; text-align: center; }
+      .nav-links { justify-content: center; }
+      .quick { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .quick a:last-child { grid-column: 1 / -1; }
+    }
+    @media (max-width: 480px) {
+      .hero { padding: 48px 15px 64px; }
+      section { padding-top: 38px; }
+      .card { padding: 18px; }
+      th, td { padding: 10px; font-size: 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <div class="brand">
+        উপায়ন কম্পিউটার ট্রেনিং সেন্টার
+        <small>UPAYAN COMPUTER TRAINING CENTER</small>
+        <small>কলেজ রোড, কলেজ গেইট সংলগ্ন, নান্দিনা, জামালপুর</small>
+      </div>
+      <nav class="nav-links" aria-label="প্রধান নেভিগেশন">
+        <a href="#exam">পরীক্ষা</a>
+        <a href="#course">কোর্স</a>
+        <a href="#apply">আবেদন</a>
+        <a href="#results">ফলাফল</a>
+        <a href="#contact">যোগাযোগ</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <span class="tag">মেধাবৃত্তি পরীক্ষা ২০২৬</span>
+      <h1 id="hero-title">মেধাবৃত্তি তথ্যকেন্দ্রে আপনাকে স্বাগতম</h1>
+     
+      <div class="hero-offer">
+        <p>কম্পিউটার বেসিক কোর্সে সরাসরি</p>
+        <strong>৬০% ছাড়</strong>
+        <span class="offer-pill">৬ মাসের কম্পিউটার বেসিক কোর্স</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <nav class="quick" aria-label="দ্রুত লিংক">
+      <a href="#about"><span aria-hidden="true">🏫</span>প্রতিষ্ঠান পরিচিতি</a>
+      <a href="#exam"><span aria-hidden="true">📅</span>পরীক্ষার তথ্য</a>
+      <a href="#course"><span aria-hidden="true">💻</span>কোর্স প্ল্যান</a>
+      <a href="#prizes"><span aria-hidden="true">🏆</span>পুরস্কার</a>
+      <a href="#contact"><span aria-hidden="true">☎️</span>যোগাযোগ</a>
+    </nav>
+
+    <section id="about">
+      <h2 class="section-title">প্রতিষ্ঠান পরিচিতি</h2>
+      <p class="lead">ইউনুস মাহমুদ স্যারের হাত ধরে উপায়ন কম্পিউটার ট্রেনিং সেন্টারের যাত্রা</p>
+      <article class="card intro-card">
+        <h3>দক্ষতা অর্জনের মাধ্যমে গড়ে তুলুন আগামীর সম্ভাবনাময় ক্যারিয়ার</h3>
+        <p>উপায়ন কম্পিউটার ট্রেনিং সেন্টার একটি আধুনিক ও শিক্ষার্থীবান্ধব কম্পিউটার প্রশিক্ষণ প্রতিষ্ঠান। ২০২৩ সালের ২৫ অক্টোবর প্রতিষ্ঠানটির যাত্রা শুরু হয়। শিক্ষার্থীদের প্রযুক্তিগত জ্ঞান ও বাস্তবমুখী দক্ষতা অর্জনে সহায়তা করাই আমাদের মূল লক্ষ্য।</p>
+        <p>এখানে ৩ ও ৬ মাসের বেসিক কম্পিউটার কোর্স, ৬ মাসের অ্যাডভান্স লেভেল, ১ বছর মেয়াদি কম্পিউটার ডিপ্লোমা এবং SSC ও HSC ICT বিষয়ে প্রশিক্ষণ দেওয়া হয়। শিক্ষার্থীরা MS Word, MS Excel, PowerPoint, বাংলা ও ইংরেজি টাইপিংসহ প্রয়োজনীয় কম্পিউটার দক্ষতা অর্জনের সুযোগ পায়।</p>
+        <p>আমাদের বিশ্বাস, সঠিক প্রশিক্ষণ ও নিয়মিত অনুশীলন একজন শিক্ষার্থীকে আত্মবিশ্বাসী ও দক্ষ করে তুলতে পারে। প্রযুক্তিনির্ভর ভবিষ্যতের জন্য আজই শুরু হোক আপনার দক্ষতা অর্জনের যাত্রা।</p>
+      </article>
+    </section>
+
+    <section id="exam">
+      <h2 class="section-title">মেধাবৃত্তি পরীক্ষার নিয়মাবলি, সময়সূচি ও সিলেবাস</h2>
+      <p class="lead">আবেদনের আগে পরীক্ষার গুরুত্বপূর্ণ তথ্য দেখে নিন</p>
+      <div class="grid">
+        <article class="card info-card"><h3>👤 যোগ্যতা</h3><p>ইন্টারমিডিয়েট (HSC)-এর বর্তমান শিক্ষার্থী</p></article>
+        <article class="card info-card"><h3>📚 সিলেবাস</h3><p> *HSC-ICT, *HSC-বাংলা ও *সাধারণ জ্ঞান</p></article>
+        <article class="card info-card"><h3>📅 আবেদনের শেষ তারিখ</h3><p>০৯ ডিসেম্বর ২০২৬</p></article>
+        <article class="card info-card"><h3>⏰ পরীক্ষার তারিখ</h3><p>১০ ডিসেম্বর ২০২৬</p></article>
+      </div>
+      <div class="notice">ℹ️ প্রশ্নের ধরন: বহুনির্বাচনি। **পরীক্ষার সময় কর্তৃপক্ষ নির্ধারণ করবেন।**</div>
+    </section>
+
+    <section id="course">
+      <h2 class="section-title">ছয় মাসের কম্পিউটার বেসিক কোর্স প্ল্যান</h2>
+      <p class="lead">প্রস্তাবিত পূর্ণাঙ্গ কোর্স পরিকল্পনা</p>
+      <div class="card scroll">
+        <table>
+          <thead><tr><th>মাস</th><th>বিষয়</th><th>বিস্তারিত পাঠ</th></tr></thead>
+          <tbody>
+            <tr><td>১ম মাস</td><td>Computer Fundamentals</td><td>কম্পিউটার পরিচিতি, প্রকারভেদ, Hardware, Software, Windows, File ও Folder</td></tr>
+            <tr><td>২য় মাস</td><td>Typing &amp; Windows</td><td>বাংলা ও ইংরেজি টাইপিং, Keyboard Shortcut, File Management</td></tr>
+            <tr><td>৩য় মাস</td><td>MS Word</td><td>Home, Insert, Layout, Table, Page Setup, CV, আবেদনপত্র ও দরখাস্ত</td></tr>
+            <tr><td>৪র্থ মাস</td><td>MS Excel</td><td>Cell, Row, Column, Formula, Function, SUM, AVERAGE, IF, Chart ও হিসাব</td></tr>
+            <tr><td>৫ম মাস</td><td>PowerPoint, Hardware &amp; Internet</td><td>Slide Design, Animation, Presentation, RAM, SSD, Motherboard, Cable, Internet Browsing, Email ও Online Form</td></tr>
+            <tr><td>৬ষ্ঠ মাস</td><td>Practical &amp; Project</td><td>বাস্তব কাজ, অফিসিয়াল ডকুমেন্ট, Excel Project, Printing, PDF ও Final Exam</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <article class="card list-card">
+        <h3>কোর্সে আরও যা শেখানো হবে</h3>
+        <ul>
+          <li>কম্পিউটার ও Windows-এর ব্যবহার</li><li>Keyboard Shortcut ও File Management</li>
+          <li>ইন্টারনেট ব্রাউজিং ও অনলাইন নিরাপত্তা</li><li>ই-মেইল তৈরি, পাঠানো ও সংযুক্তি যোগ করা</li>
+          <li>অনলাইন ফরম পূরণ ও তথ্য আপলোড</li><li>PDF তৈরি, স্ক্যান ও প্রিন্টিং</li>
+          <li>Excel-এ হিসাব, ফলাফল ও Chart তৈরি</li><li>বাস্তবভিত্তিক প্রজেক্ট, ব্যবহারিক পরীক্ষা ও কাজের মূল্যায়ন</li>
+        </ul>
+      </article>
+      <article class="card list-card">
+        <h3>কোর্স শেষে শিক্ষার্থীরা যা করতে পারবে</h3>
+        <ul>
+          <li>বাংলা ও ইংরেজিতে দ্রুত টাইপিং</li><li>MS Word দিয়ে অফিসিয়াল ডকুমেন্ট তৈরি</li>
+          <li>MS Excel দিয়ে হিসাব-নিকাশ ও ফলাফল তৈরি</li><li>PowerPoint দিয়ে প্রেজেন্টেশন তৈরি</li>
+          <li>CV, আবেদনপত্র ও অফিসিয়াল চিঠি তৈরি</li><li>ই-মেইল ও অনলাইন ফরম ব্যবহার</li><li>PDF তৈরি, স্ক্যান ও প্রিন্ট</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="prizes">
+      <h2 class="section-title">পুরস্কার ও বিশেষ সুবিধা</h2>
+      <p class="lead">মেধাতালিকায় স্থান অর্জনকারীদের জন্য বিশেষ পুরস্কার</p>
+      <div class="grid">
+        <article class="card prize-card"><h3>🥇 ১ম–৫ম স্থান</h3><p>আকর্ষণীয় দেয়াল ঘড়ি পুরস্কার।</p></article>
+        <article class="card prize-card"><h3>🎓 ১ম–২০তম স্থান</h3><p class="old-price">৪,৫০০ টাকা</p><p><small>এককালীন পরিশোধে</small></p><p class="price">১,৮০০ টাকা</p><p>কম্পিউটার বেসিক কোর্সে ৬০% ছাড়।</p></article>
+        <article class="card prize-card"><h3>🎁 সকল অংশগ্রহণকারী</h3><p>সবার জন্য থাকছে নিশ্চিত পুরস্কার।</p></article>
+      </div>
+    </section>
+
+    <section id="apply">
+      <h2 class="section-title">অনলাইন আবেদন ফরম</h2>
+      <p class="lead">তথ্য পূরণ করে WhatsApp-এ আবেদন পাঠান</p>
+      <div class="card form-card">
+        <form id="applyForm">
+          <label for="applicantName">আবেদনকারীর নাম *</label>
+          <input id="applicantName" name="name" autocomplete="name" required placeholder="সম্পূর্ণ নাম">
+          <label for="college">কলেজের নাম *</label>
+          <input id="college" name="college" required placeholder="কলেজের নাম">
+          <label for="studentClass">শ্রেণি *</label>
+          <select id="studentClass" name="class" required>
+            <option value="">নির্বাচন করুন</option><option>একাদশ</option><option>দ্বাদশ</option><option>অন্যান্য ইন্টারমিডিয়েট</option>
+          </select>
+          <label for="mobile">মোবাইল নম্বর *</label>
+          <input id="mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel" required placeholder="01XXXXXXXXX" pattern="01[0-9]{9}" title="১১ সংখ্যার বাংলাদেশি মোবাইল নম্বর লিখুন">
+          <button class="btn whatsapp-btn" type="submit">WhatsApp-এ আবেদন পাঠান</button>
+        </form>
+        <p class="small">এই ফরমের তথ্য ডেটাবেজে সংরক্ষণ হয় না। পূরণ করা তথ্য WhatsApp বার্তায় পাঠানোর জন্য প্রস্তুত হবে।</p>
+      </div>
+    </section>
+
+    <section id="results">
+      <h2 class="section-title">ফলাফল ও মেধাতালিকা</h2>
+      <p class="lead">ফলাফল প্রকাশের পর মেধাতালিকা ও পুরস্কারের তথ্য এখানে জানানো হবে</p>
+      <div class="card result-card">
+        <p>পরীক্ষার ফলাফল, প্রথম ২০ জনের মেধাতালিকা, পুরস্কার বিজয়ীদের নাম এবং পুরস্কার বিতরণের তথ্য ফেসবুক পেইজে আপলোড করা হবে অথবা অফিস থেকে জানা যাবে।</p>
+        <div class="placeholder">📢 ফলাফল প্রকাশিত হলে তথ্য এখানে জানানো হবে।</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">যোগাযোগ</h2>
+      <div class="card contact-card">
+        <h3>উপায়ন কম্পিউটার ট্রেনিং সেন্টার</h3>
+        <p>ঠিকানা: নান্দিনা কলেজ গেইট সংলগ্ন, নান্দিনা, জামালপুর।</p>
+        <p>WhatsApp: 01577-416188</p>
+        <a class="btn whatsapp-btn" href="https://wa.me/8801577416188" target="_blank" rel="noopener noreferrer">WhatsApp-এ যোগাযোগ করুন</a>
+        <p class="batch">নতুন ব্যাচে ভর্তি চলছে!</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <strong>উপায়ন কম্পিউটার ট্রেনিং সেন্টার</strong>
+      <p>কলেজ রোড, কলেজ গেইট সংলগ্ন, নান্দিনা, জামালপুর</p>
+      <p>WhatsApp: 01577-416188</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("applyForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      const whatsappNumber = "8801577416188";
+      const name = document.getElementById("applicantName").value.trim();
+      const college = document.getElementById("college").value.trim();
+      const studentClass = document.getElementById("studentClass").value;
+      const mobile = document.getElementById("mobile").value.trim();
+      const message = [
+        "অনলাইন আবেদন",
+        "",
+        `আবেদনকারীর নাম: ${name}`,
+        `কলেজের নাম: ${college}`,
+        `শ্রেণি: ${studentClass}`,
+        `মোবাইল নম্বর: ${mobile}`
+      ].join("\n");
+      const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+      window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    });
+  </script>
+</body>
+</html>
+```
